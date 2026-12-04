@@ -1,48 +1,25 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=00FF88&center=true&vCenter=true&width=620&lines=%24+whoami;Mixalis+Fardellas;founder+%40+HackerAcademy;learn+hacking+by+doing+it" alt="whoami" />
-
-**Founder and builder of [HackerAcademy](https://hackeracademy.io)** · Computer Science, Heraklion 🇬🇷
-
-<a href="https://hackeracademy.io"><img src="https://img.shields.io/badge/hackeracademy.io-live-00ff88?style=for-the-badge&labelColor=0d1117" alt="HackerAcademy is live" /></a>
-
-</div>
-
----
-
-### `> cat now.txt`
-
-I'm building **HackerAcademy**, a game that teaches cybersecurity from the attacker's side so you learn how to defend.
-
-- 🎮 Bite-sized lessons with real terminal puzzles, streaks, XP and weekly leagues
-- 🧪 30 sandboxed hacking labs: phishing, Wi-Fi, OSINT, password cracking, exploit dev, malware autopsy
-- 🛡️ Everything runs in a sealed simulation: fictional targets, no real systems touched
-- 🚀 Next up: a full redesign and native iOS and Android apps
-
-### `> ls ~/stack`
+### Mixalis Fardellas
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF" />
-<img src="https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
-<img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3FCF8E" />
-<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/Cloudflare_Workers-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020" />
-<img src="https://img.shields.io/badge/Stripe-0d1117?style=flat-square&logo=stripe&logoColor=635BFF" />
-<img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF" />
+<img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Vite-0d1117?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+<img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Stripe-0d1117?style=for-the-badge&logo=stripe&logoColor=635BFF" alt="Stripe" />
+<img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
 </p>
 
-### `> git log --graph`
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Michael-Fardellas&theme=dark&background=0d1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&hide_border=true" alt="contribution streak" />
+<p>
+<img src="https://img.shields.io/badge/Claude-168.8B_tokens-D97757?style=for-the-badge&logo=claude&logoColor=D97757&labelColor=0d1117" alt="Claude: 168.8B tokens" />
+<img src="https://img.shields.io/badge/ChatGPT_Codex-19.5B_tokens-ffffff?style=for-the-badge&logo=openai&logoColor=ffffff&labelColor=0d1117" alt="ChatGPT Codex: 19.5B tokens" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Michael-Fardellas/Michael-Fardellas/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Michael-Fardellas/Michael-Fardellas/output/snake.svg" alt="contribution snake" />
+  <img src="https://raw.githubusercontent.com/Michael-Fardellas/Michael-Fardellas/output/snake.svg" alt="contribution graph" />
 </picture>
-
-</div>
