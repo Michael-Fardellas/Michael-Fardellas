@@ -1,11 +1,6 @@
 ### Mixalis Fardellas
 
-```console
-$ whoami --stats
-contributions     4,490
-claude tokens     168,823,158,490
-chatgpt tokens    77,605,118,995
-```
+
 
 **ai**
 <p>
